@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37502.11 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Assignment Chapter 6. Design with Functions", "Assignment Chapter 6. Design with Functions\Assignment Chapter 6. Design with Functions.pyproj", "{C6654749-9924-4DEF-ACB5-864E71F12D1F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C6654749-9924-4DEF-ACB5-864E71F12D1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6654749-9924-4DEF-ACB5-864E71F12D1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D4FF7097-974C-40DA-AD03-1AE6A2CDB452}
+	EndGlobalSection
+EndGlobal
